@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "id": 562815,
+      "league": "Denmark Superligaen",
+      "home": "Lyngby",
+      "away": "Viborg",
+      "home_score_at_entry": 1,
+      "away_score_at_entry": 2,
+      "minute_at_entry": 67,
+      "market": "Over 0.5 gol",
+      "corner_market": "Over +7.5 escanteios",
+      "entry_type": "both",
+      "odd": null,
+      "prob": null,
+      "lps_at_entry": 72.9,
+      "confidence": "Alta",
+      "entered_at": "2026-11-29T14:27:08.618906+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-11-29T14:27:08.618909+00:00"
+    },
+    {
       "id": 562935,
       "league": "England Premier League",
       "home": "Everton",
@@ -16,9 +38,9 @@
       "lps_at_entry": 73.4,
       "confidence": "Alta",
       "entered_at": "2026-11-29T12:46:15.441792+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-11-29T14:27:08.618968+00:00",
+      "final_score": "1 x 1",
       "note": null,
       "last_alerted_at": "2026-11-29T12:46:15.441796+00:00"
     },
@@ -90,6 +112,6 @@
     }
   ],
   "last_opportunity_ids": [
-    "562935"
+    "562815"
   ]
 }
