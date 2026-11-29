@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "id": 563074,
+      "league": "Poland Ekstraklasa",
+      "home": "Jagiellonia Bialystok",
+      "away": "Radomiak Radom",
+      "home_score_at_entry": 2,
+      "away_score_at_entry": 1,
+      "minute_at_entry": 82,
+      "market": "Over 0.5 gol",
+      "corner_market": "Over +7.5 escanteios",
+      "entry_type": "both",
+      "odd": null,
+      "prob": null,
+      "lps_at_entry": 75.8,
+      "confidence": "Alta",
+      "entered_at": "2026-11-29T20:57:12.145062+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-11-29T20:57:12.145066+00:00"
+    },
+    {
       "id": 562815,
       "league": "Denmark Superligaen",
       "home": "Lyngby",
@@ -16,9 +38,9 @@
       "lps_at_entry": 72.9,
       "confidence": "Alta",
       "entered_at": "2026-11-29T14:27:08.618906+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-11-29T20:57:12.145280+00:00",
+      "final_score": "2 x 4",
       "note": null,
       "last_alerted_at": "2026-11-29T14:27:08.618909+00:00"
     },
@@ -87,31 +109,9 @@
       "final_score": "2 x 1",
       "note": null,
       "last_alerted_at": "2026-11-28T18:13:21.582878+00:00"
-    },
-    {
-      "id": 558321,
-      "league": "Hungary NB I",
-      "home": "Gyori ETO",
-      "away": "Debreceni VSC",
-      "home_score_at_entry": 1,
-      "away_score_at_entry": 2,
-      "minute_at_entry": 72,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over +7.5 escanteios",
-      "entry_type": "both",
-      "odd": null,
-      "prob": null,
-      "lps_at_entry": 74.3,
-      "confidence": "Alta",
-      "entered_at": "2026-11-27T20:08:56.889008+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
-      "note": null,
-      "last_alerted_at": "2026-11-27T20:08:56.889011+00:00"
     }
   ],
   "last_opportunity_ids": [
-    "562815"
+    "563074"
   ]
 }
