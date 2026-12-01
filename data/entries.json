@@ -1,27 +1,4 @@
 {
-  "entries": [
-    {
-      "id": 563074,
-      "league": "Poland Ekstraklasa",
-      "home": "Jagiellonia Bialystok",
-      "away": "Radomiak Radom",
-      "home_score_at_entry": 2,
-      "away_score_at_entry": 1,
-      "minute_at_entry": 82,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over +7.5 escanteios",
-      "entry_type": "both",
-      "odd": null,
-      "prob": null,
-      "lps_at_entry": 75.8,
-      "confidence": "Alta",
-      "entered_at": "2026-11-29T20:57:12.145062+00:00",
-      "status": "green",
-      "settled_at": "2026-11-29T21:52:59.588403+00:00",
-      "final_score": "2 x 1",
-      "note": null,
-      "last_alerted_at": "2026-11-29T20:57:12.145066+00:00"
-    }
-  ],
+  "entries": [],
   "last_opportunity_ids": []
 }
