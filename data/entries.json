@@ -16,9 +16,9 @@
       "lps_at_entry": 70.3,
       "confidence": "Alta",
       "entered_at": "2026-12-05T16:32:42.792997+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-05T17:53:57.690689+00:00",
+      "final_score": "5 x 1",
       "note": null,
       "last_alerted_at": "2026-12-05T16:32:42.792998+00:00"
     },
@@ -38,9 +38,9 @@
       "lps_at_entry": 71.7,
       "confidence": "Média",
       "entered_at": "2026-12-05T16:32:42.792992+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "red",
+      "settled_at": "2026-12-05T17:53:57.690697+00:00",
+      "final_score": "0 x 0",
       "note": null,
       "last_alerted_at": "2026-12-05T16:32:42.792994+00:00"
     },
@@ -60,9 +60,9 @@
       "lps_at_entry": 71.8,
       "confidence": "Alta",
       "entered_at": "2026-12-05T16:32:42.792988+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-05T17:53:57.690702+00:00",
+      "final_score": "1 x 1",
       "note": null,
       "last_alerted_at": "2026-12-05T16:32:42.792990+00:00"
     },
@@ -82,10 +82,10 @@
       "lps_at_entry": 71.9,
       "confidence": "Alta",
       "entered_at": "2026-12-05T16:32:42.792984+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
-      "note": null,
+      "status": "n_d",
+      "settled_at": "2026-12-05T17:53:57.690705+00:00",
+      "final_score": "1 x 1",
+      "note": "Mercado de escanteios sem dado final disponível (N/D)",
       "last_alerted_at": "2026-12-05T16:32:42.792985+00:00"
     },
     {
@@ -104,9 +104,9 @@
       "lps_at_entry": 73.0,
       "confidence": "Alta",
       "entered_at": "2026-12-05T16:32:42.792979+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-05T17:53:57.690709+00:00",
+      "final_score": "1 x 1",
       "note": null,
       "last_alerted_at": "2026-12-05T16:32:42.792980+00:00"
     },
@@ -126,9 +126,9 @@
       "lps_at_entry": 74.8,
       "confidence": "Alta",
       "entered_at": "2026-12-05T16:32:42.792970+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-05T17:53:57.690711+00:00",
+      "final_score": "1 x 2",
       "note": null,
       "last_alerted_at": "2026-12-05T16:32:42.792975+00:00"
     },
@@ -148,20 +148,12 @@
       "lps_at_entry": 75.3,
       "confidence": "Alta",
       "entered_at": "2026-12-05T16:32:42.792960+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-05T17:53:57.690714+00:00",
+      "final_score": "2 x 2",
       "note": null,
       "last_alerted_at": "2026-12-05T16:32:42.792964+00:00"
     }
   ],
-  "last_opportunity_ids": [
-    "570764",
-    "570766",
-    "570781",
-    "570941",
-    "570944",
-    "570954",
-    "570973"
-  ]
+  "last_opportunity_ids": []
 }
