@@ -16,10 +16,10 @@
       "lps_at_entry": 73.3,
       "confidence": "Alta",
       "entered_at": "2026-12-06T13:36:25.490111+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
-      "note": null,
+      "status": "n_d",
+      "settled_at": "2026-12-06T20:46:53.976066+00:00",
+      "final_score": "1 x 1",
+      "note": "Mercado de escanteios sem dado final disponível (N/D)",
       "last_alerted_at": "2026-12-06T13:36:25.490115+00:00"
     },
     {
@@ -221,7 +221,5 @@
       "last_alerted_at": "2026-12-05T16:32:42.792964+00:00"
     }
   ],
-  "last_opportunity_ids": [
-    "573907"
-  ]
+  "last_opportunity_ids": []
 }
