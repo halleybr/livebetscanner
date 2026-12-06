@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "id": 573907,
+      "league": "England Championship",
+      "home": "Burnley",
+      "away": "Preston",
+      "home_score_at_entry": 1,
+      "away_score_at_entry": 1,
+      "minute_at_entry": 74,
+      "market": null,
+      "corner_market": "Over +7.5 escanteios",
+      "entry_type": "corners",
+      "odd": 1.17,
+      "prob": 81.8,
+      "lps_at_entry": 73.3,
+      "confidence": "Alta",
+      "entered_at": "2026-12-06T13:36:25.490111+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-12-06T13:36:25.490115+00:00"
+    },
+    {
       "id": 573948,
       "league": "Poland I Liga",
       "home": "Polonia Warsaw",
@@ -16,10 +38,10 @@
       "lps_at_entry": 71.3,
       "confidence": "Alta",
       "entered_at": "2026-12-06T12:26:55.841601+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
-      "note": null,
+      "status": "n_d",
+      "settled_at": "2026-12-06T13:36:25.490169+00:00",
+      "final_score": "1 x 1",
+      "note": "Mercado de escanteios sem dado final disponível (N/D)",
       "last_alerted_at": "2026-12-06T12:26:55.841604+00:00"
     },
     {
@@ -200,7 +222,6 @@
     }
   ],
   "last_opportunity_ids": [
-    "573948",
-    "574460"
+    "573907"
   ]
 }
