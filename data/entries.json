@@ -16,9 +16,9 @@
       "lps_at_entry": 78.4,
       "confidence": "Alta",
       "entered_at": "2026-12-08T11:12:39.542640+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-08T12:49:07.638330+00:00",
+      "final_score": "5 x 2",
       "note": null,
       "last_alerted_at": "2026-12-08T11:12:39.542644+00:00"
     },
@@ -43,53 +43,7 @@
       "final_score": "1 x 1",
       "note": "Mercado de escanteios sem dado final disponível (N/D)",
       "last_alerted_at": "2026-12-06T13:36:25.490115+00:00"
-    },
-    {
-      "id": 573948,
-      "league": "Poland I Liga",
-      "home": "Polonia Warsaw",
-      "away": "Podbeskidzie Bielsko Biala",
-      "home_score_at_entry": 0,
-      "away_score_at_entry": 1,
-      "minute_at_entry": 65,
-      "market": null,
-      "corner_market": "Over +7.5 escanteios",
-      "entry_type": "corners",
-      "odd": 1.17,
-      "prob": 81.8,
-      "lps_at_entry": 71.3,
-      "confidence": "Alta",
-      "entered_at": "2026-12-06T12:26:55.841601+00:00",
-      "status": "n_d",
-      "settled_at": "2026-12-06T13:36:25.490169+00:00",
-      "final_score": "1 x 1",
-      "note": "Mercado de escanteios sem dado final disponível (N/D)",
-      "last_alerted_at": "2026-12-06T12:26:55.841604+00:00"
-    },
-    {
-      "id": 574460,
-      "league": "France U19 League",
-      "home": "Troyes U19",
-      "away": "Dijon U19",
-      "home_score_at_entry": 0,
-      "away_score_at_entry": 2,
-      "minute_at_entry": 68,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over de escanteios (total)",
-      "entry_type": "both",
-      "odd": 1.17,
-      "prob": 78.68,
-      "lps_at_entry": 73.7,
-      "confidence": "Alta",
-      "entered_at": "2026-12-06T12:26:55.841594+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
-      "note": null,
-      "last_alerted_at": "2026-12-06T12:26:55.841596+00:00"
     }
   ],
-  "last_opportunity_ids": [
-    "577819"
-  ]
+  "last_opportunity_ids": []
 }
