@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "id": 577819,
+      "league": "Thailand League Cup",
+      "home": "Burapha United",
+      "away": "Rasi Salai United",
+      "home_score_at_entry": 2,
+      "away_score_at_entry": 2,
+      "minute_at_entry": 53,
+      "market": "Over 0.5 gol",
+      "corner_market": "Over de escanteios (total)",
+      "entry_type": "both",
+      "odd": 1.11,
+      "prob": 80.5,
+      "lps_at_entry": 78.4,
+      "confidence": "Alta",
+      "entered_at": "2026-12-08T11:12:39.542640+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-12-08T11:12:39.542644+00:00"
+    },
+    {
       "id": 573907,
       "league": "England Championship",
       "home": "Burnley",
@@ -67,5 +89,7 @@
       "last_alerted_at": "2026-12-06T12:26:55.841596+00:00"
     }
   ],
-  "last_opportunity_ids": []
+  "last_opportunity_ids": [
+    "577819"
+  ]
 }
