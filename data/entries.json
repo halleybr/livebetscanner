@@ -1,6 +1,50 @@
 {
   "entries": [
     {
+      "id": 577926,
+      "league": "UEFA Champions League",
+      "home": "LASK Linz",
+      "away": "Fenerbahce",
+      "home_score_at_entry": 2,
+      "away_score_at_entry": 2,
+      "minute_at_entry": 90,
+      "market": "Over 0.5 gol",
+      "corner_market": "Over de escanteios (total)",
+      "entry_type": "both",
+      "odd": 1.13,
+      "prob": 85.77,
+      "lps_at_entry": 70.9,
+      "confidence": "Alta",
+      "entered_at": "2026-12-09T21:48:01.826019+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-12-09T21:48:01.826022+00:00"
+    },
+    {
+      "id": 577916,
+      "league": "England Championship",
+      "home": "Southampton",
+      "away": "Burnley",
+      "home_score_at_entry": 1,
+      "away_score_at_entry": 0,
+      "minute_at_entry": 88,
+      "market": "Over 0.5 gol",
+      "corner_market": "Over +7.5 escanteios",
+      "entry_type": "both",
+      "odd": null,
+      "prob": null,
+      "lps_at_entry": 74.7,
+      "confidence": "Alta",
+      "entered_at": "2026-12-09T21:48:01.826006+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-12-09T21:48:01.826011+00:00"
+    },
+    {
       "id": 577819,
       "league": "Thailand League Cup",
       "home": "Burapha United",
@@ -23,5 +67,8 @@
       "last_alerted_at": "2026-12-08T11:12:39.542644+00:00"
     }
   ],
-  "last_opportunity_ids": []
+  "last_opportunity_ids": [
+    "577916",
+    "577926"
+  ]
 }
