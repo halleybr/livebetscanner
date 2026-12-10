@@ -43,28 +43,6 @@
       "final_score": "1 x 1",
       "note": null,
       "last_alerted_at": "2026-12-09T21:48:01.826011+00:00"
-    },
-    {
-      "id": 577819,
-      "league": "Thailand League Cup",
-      "home": "Burapha United",
-      "away": "Rasi Salai United",
-      "home_score_at_entry": 2,
-      "away_score_at_entry": 2,
-      "minute_at_entry": 53,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over de escanteios (total)",
-      "entry_type": "both",
-      "odd": 1.11,
-      "prob": 80.5,
-      "lps_at_entry": 78.4,
-      "confidence": "Alta",
-      "entered_at": "2026-12-08T11:12:39.542640+00:00",
-      "status": "green",
-      "settled_at": "2026-12-08T12:49:07.638330+00:00",
-      "final_score": "5 x 2",
-      "note": null,
-      "last_alerted_at": "2026-12-08T11:12:39.542644+00:00"
     }
   ],
   "last_opportunity_ids": []
