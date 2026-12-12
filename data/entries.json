@@ -21,53 +21,7 @@
       "final_score": null,
       "note": null,
       "last_alerted_at": "2026-12-11T21:16:09.725155+00:00"
-    },
-    {
-      "id": 577926,
-      "league": "UEFA Champions League",
-      "home": "LASK Linz",
-      "away": "Fenerbahce",
-      "home_score_at_entry": 2,
-      "away_score_at_entry": 2,
-      "minute_at_entry": 90,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over de escanteios (total)",
-      "entry_type": "both",
-      "odd": 1.13,
-      "prob": 85.77,
-      "lps_at_entry": 70.9,
-      "confidence": "Alta",
-      "entered_at": "2026-12-09T21:48:01.826019+00:00",
-      "status": "green",
-      "settled_at": "2026-12-09T23:15:47.696697+00:00",
-      "final_score": "2 x 2",
-      "note": null,
-      "last_alerted_at": "2026-12-09T21:48:01.826022+00:00"
-    },
-    {
-      "id": 577916,
-      "league": "England Championship",
-      "home": "Southampton",
-      "away": "Burnley",
-      "home_score_at_entry": 1,
-      "away_score_at_entry": 0,
-      "minute_at_entry": 88,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over +7.5 escanteios",
-      "entry_type": "both",
-      "odd": null,
-      "prob": null,
-      "lps_at_entry": 74.7,
-      "confidence": "Alta",
-      "entered_at": "2026-12-09T21:48:01.826006+00:00",
-      "status": "green",
-      "settled_at": "2026-12-09T23:15:47.696705+00:00",
-      "final_score": "1 x 1",
-      "note": null,
-      "last_alerted_at": "2026-12-09T21:48:01.826011+00:00"
     }
   ],
-  "last_opportunity_ids": [
-    "579128"
-  ]
+  "last_opportunity_ids": []
 }
