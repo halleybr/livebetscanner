@@ -16,14 +16,12 @@
       "lps_at_entry": 77.9,
       "confidence": "Alta",
       "entered_at": "2026-12-17T22:19:35.964855+00:00",
-      "status": "ativa",
-      "settled_at": null,
-      "final_score": null,
+      "status": "green",
+      "settled_at": "2026-12-17T22:44:26.890681+00:00",
+      "final_score": "3 x 1",
       "note": null,
       "last_alerted_at": "2026-12-17T22:19:35.964860+00:00"
     }
   ],
-  "last_opportunity_ids": [
-    "587509"
-  ]
+  "last_opportunity_ids": []
 }
