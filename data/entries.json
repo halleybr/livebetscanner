@@ -1,4 +1,29 @@
 {
-  "entries": [],
-  "last_opportunity_ids": []
+  "entries": [
+    {
+      "id": 593576,
+      "league": "Australia A-League",
+      "home": "Macarthur FC",
+      "away": "Central Coast Mariners",
+      "home_score_at_entry": 2,
+      "away_score_at_entry": 3,
+      "minute_at_entry": 83,
+      "market": "Over 0.5 gol",
+      "corner_market": "Over +7.5 escanteios",
+      "entry_type": "both",
+      "odd": null,
+      "prob": null,
+      "lps_at_entry": 73.8,
+      "confidence": "Média",
+      "entered_at": "2026-12-21T09:42:05.941537+00:00",
+      "status": "ativa",
+      "settled_at": null,
+      "final_score": null,
+      "note": null,
+      "last_alerted_at": "2026-12-21T09:42:05.941541+00:00"
+    }
+  ],
+  "last_opportunity_ids": [
+    "593576"
+  ]
 }
