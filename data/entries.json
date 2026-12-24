@@ -1,27 +1,4 @@
 {
-  "entries": [
-    {
-      "id": 594194,
-      "league": "England EFL Trophy",
-      "home": "Notts County",
-      "away": "Blackpool",
-      "home_score_at_entry": 2,
-      "away_score_at_entry": 2,
-      "minute_at_entry": 90,
-      "market": "Over 0.5 gol",
-      "corner_market": "Over +7.5 escanteios",
-      "entry_type": "both",
-      "odd": null,
-      "prob": null,
-      "lps_at_entry": 73.4,
-      "confidence": "Alta",
-      "entered_at": "2026-12-22T20:56:56.675742+00:00",
-      "status": "green",
-      "settled_at": "2026-12-22T22:02:17.054451+00:00",
-      "final_score": "2 x 2",
-      "note": null,
-      "last_alerted_at": "2026-12-22T20:56:56.675745+00:00"
-    }
-  ],
+  "entries": [],
   "last_opportunity_ids": []
 }
